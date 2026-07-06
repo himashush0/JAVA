@@ -5,9 +5,6 @@
         //* * * *
 // this is 2nd star pattern question ::
         //* * * *
-        //* * *
-        //* *
-        //*
 
 
 public class practice_2 {
